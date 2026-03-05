@@ -1,0 +1,388 @@
+{
+  "cheatsheetData": [
+    {
+      "title": "Application",
+      "binds": [
+        {
+          "keys": "Super + T",
+          "desc": " kitty"
+        },
+        {
+          "keys": "Super + E",
+          "desc": " file manager"
+        },
+        {
+          "keys": "Super + Shift + S",
+          "desc": "󰹑 take quickshell screenshots"
+        }
+      ]
+    },
+    {
+      "title": "toggle windows",
+      "binds": [
+        {
+          "keys": "Super + Q",
+          "desc": "󱚡 kill active task"
+        },
+        {
+          "keys": "Alt + RETURN",
+          "desc": " toggle fullscreen"
+        },
+        {
+          "keys": "Super + Alt + SPACE",
+          "desc": " toggle floating"
+        },
+        {
+          "keys": "Super + J",
+          "desc": "󰤼 Split windows"
+        },
+        {
+          "keys": "Super + F",
+          "desc": " Set active window to fullscreen"
+        },
+        {
+          "keys": "Super + Shift + T",
+          "desc": " Toggle all windows into floating mode"
+        },
+        {
+          "keys": "Super + M",
+          "desc": " Maximize Window"
+        },
+        {
+          "keys": "Super + R",
+          "desc": "toggle split"
+        }
+      ]
+    },
+    {
+      "title": "Move focus with mainMod + arrow keys",
+      "binds": [
+        {
+          "keys": "Super + LEFT",
+          "desc": " move focus left"
+        },
+        {
+          "keys": "Super + RIGHT",
+          "desc": " move focus right"
+        },
+        {
+          "keys": "Super + UP",
+          "desc": " move focus up"
+        },
+        {
+          "keys": "Super + DOWN",
+          "desc": " move focus down"
+        },
+        {
+          "keys": "Super + H",
+          "desc": " move focus left"
+        },
+        {
+          "keys": "Super + L",
+          "desc": " move focus right"
+        },
+        {
+          "keys": "Super + K",
+          "desc": " move focus up"
+        },
+        {
+          "keys": "Super + J",
+          "desc": " move focus down"
+        }
+      ]
+    },
+    {
+      "title": "Scroll through existing workspaces",
+      "binds": [
+        {
+          "keys": "Super + Scroll Down",
+          "desc": "scroll exist workspace"
+        },
+        {
+          "keys": "Super + Scroll Up",
+          "desc": "scroll exist workspace"
+        }
+      ]
+    },
+    {
+      "title": "Move Windows",
+      "binds": [
+        {
+          "keys": "Super + Ctrl + LEFT",
+          "desc": " move exist windows to left"
+        },
+        {
+          "keys": "Super + Ctrl + RIGHT",
+          "desc": " move exist windows to right"
+        },
+        {
+          "keys": "Super + Ctrl + UP",
+          "desc": " move exist windows to up"
+        },
+        {
+          "keys": "Super + Ctrl + DOWN",
+          "desc": " move exist windows to down"
+        }
+      ]
+    },
+    {
+      "title": "Move/Resize focused window",
+      "binds": [
+        {
+          "keys": "Super + Left Click",
+          "desc": " Move focus windows"
+        },
+        {
+          "keys": "Super + Right Click",
+          "desc": "󰩨 Resize focus windows"
+        },
+        {
+          "keys": "Super + Z",
+          "desc": " Move focus windows"
+        },
+        {
+          "keys": "Super + X",
+          "desc": "󰩨 Resize focus windows"
+        },
+        {
+          "keys": "Super + END",
+          "desc": " Move focus last windows"
+        },
+        {
+          "keys": "Super + HOME",
+          "desc": " Move focus first windows"
+        }
+      ]
+    },
+    {
+      "title": "Focus Monitor",
+      "binds": []
+    },
+    {
+      "title": "Resize windows",
+      "binds": [
+        {
+          "keys": "Super + Shift + LEFT",
+          "desc": "󰩨 Resize windows x =-50"
+        },
+        {
+          "keys": "Super + Shift + RIGHT",
+          "desc": "󰩨 Resize windows x = 50"
+        },
+        {
+          "keys": "Super + Shift + UP",
+          "desc": "󰩨 Resize windows y =-50"
+        },
+        {
+          "keys": "Super + Shift + DOWN",
+          "desc": "󰩨 Resize windows y = 50"
+        }
+      ]
+    },
+    {
+      "title": "Switch workspaces",
+      "binds": [
+        {
+          "keys": "Super + 1",
+          "desc": " Switch workspaces 1"
+        },
+        {
+          "keys": "Super + 2",
+          "desc": " Switch workspaces 2"
+        },
+        {
+          "keys": "Super + 3",
+          "desc": " Switch workspaces 3"
+        },
+        {
+          "keys": "Super + 4",
+          "desc": " Switch workspaces 4"
+        },
+        {
+          "keys": "Super + 5",
+          "desc": " Switch workspaces 5"
+        },
+        {
+          "keys": "Super + 6",
+          "desc": " Switch workspaces 6"
+        },
+        {
+          "keys": "Super + 7",
+          "desc": " Switch workspaces 7"
+        },
+        {
+          "keys": "Super + 8",
+          "desc": " Switch workspaces 8"
+        },
+        {
+          "keys": "Super + 9",
+          "desc": " Switch workspaces 9"
+        },
+        {
+          "keys": "Super + 0",
+          "desc": " Switch workspaces 10"
+        }
+      ]
+    },
+    {
+      "title": "Move active window to a workspace",
+      "binds": [
+        {
+          "keys": "Super + Shift + 1",
+          "desc": " Move active window to a workspace 1"
+        },
+        {
+          "keys": "Super + Shift + 2",
+          "desc": " Move active window to a workspace 2"
+        },
+        {
+          "keys": "Super + Shift + 3",
+          "desc": " Move active window to a workspace 3"
+        },
+        {
+          "keys": "Super + Shift + 4",
+          "desc": " Move active window to a workspace 4"
+        },
+        {
+          "keys": "Super + Shift + 5",
+          "desc": " Move active window to a workspace 5"
+        },
+        {
+          "keys": "Super + Shift + 6",
+          "desc": " Move active window to a workspace 6"
+        },
+        {
+          "keys": "Super + Shift + 7",
+          "desc": " Move active window to a workspace 7"
+        },
+        {
+          "keys": "Super + Shift + 8",
+          "desc": " Move active window to a workspace 8"
+        },
+        {
+          "keys": "Super + Shift + 9",
+          "desc": " Move active window to a workspace 9"
+        },
+        {
+          "keys": "Super + Shift + 0",
+          "desc": " Move active window to a workspace 10"
+        }
+      ]
+    },
+    {
+      "title": "Scroll through existing workspaces with scroll",
+      "binds": [
+        {
+          "keys": "Super + Scroll Down",
+          "desc": "Scroll through existing workspaces +1"
+        },
+        {
+          "keys": "Super + Scroll Up",
+          "desc": "Scroll through existing workspaces -1"
+        }
+      ]
+    },
+    {
+      "title": "Move/resize windows with mainMod + LMB/RMB and dragging",
+      "binds": [
+        {
+          "keys": "Super + Left Click",
+          "desc": " Move windows with mainMod + LMB/RMB and dragging"
+        },
+        {
+          "keys": "Super + Right Click",
+          "desc": "󰩨 resize windows with mainMod + LMB/RMB and dragging"
+        }
+      ]
+    },
+    {
+      "title": "Extra key",
+      "binds": [
+        {
+          "keys": "Bright Up",
+          "desc": "󰝝 Increase brightness by 10%"
+        },
+        {
+          "keys": "Bright Down",
+          "desc": "󰝞 Reduce brightness by 10%"
+        },
+        {
+          "keys": "Vol Up",
+          "desc": "󰝝 Increase volume by 5%"
+        },
+        {
+          "keys": "Vol Down",
+          "desc": "󰝞 Reduce volume by 5%"
+        },
+        {
+          "keys": "Mute",
+          "desc": " Toggle mute"
+        },
+        {
+          "keys": "Play",
+          "desc": " Audio play pause"
+        },
+        {
+          "keys": "Pause",
+          "desc": " Audio pause"
+        },
+        {
+          "keys": "Next",
+          "desc": "󰒭 Audio next"
+        },
+        {
+          "keys": "Prev",
+          "desc": "󰒮 Audio previous"
+        },
+        {
+          "keys": "Mic Mute",
+          "desc": "󰍬 Toggle microphone"
+        },
+        {
+          "keys": "Super + SPACE",
+          "desc": "Toggle app launcher"
+        },
+        {
+          "keys": "Super + S",
+          "desc": "Toggle control center"
+        },
+        {
+          "keys": "Super + COMMA",
+          "desc": "Toggle settings"
+        },
+        {
+          "keys": "Alt + TAB",
+          "desc": "Toggle tabs"
+        },
+        {
+          "keys": "Vol Up",
+          "desc": "Volume increase"
+        },
+        {
+          "keys": "Vol Down",
+          "desc": "Volume decrease"
+        },
+        {
+          "keys": "Mute",
+          "desc": "Mute volume "
+        },
+        {
+          "keys": "Bright Up",
+          "desc": "Brightness increase"
+        },
+        {
+          "keys": "Bright Down",
+          "desc": "Brightness decrease"
+        }
+      ]
+    }
+  ],
+  "detectedCompositor": "hyprland",
+  "niriConfigPath": "~/.config/niri/config.kdl",
+  "hyprlandConfigPath": "~/.config/hypr/config/binds.conf",
+  "modKeyVariable": "$mainMod",
+  "windowHeight": 850,
+  "windowWidth": 1550,
+  "autoHeight": true,
+  "columnCount": 2
+}
